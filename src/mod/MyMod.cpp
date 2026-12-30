@@ -399,8 +399,8 @@ bool ClangeMeMod::enable() {
     JavaVM *vm = getSelf().getJavaVM();
     const std::string modId(getSelf().getId());
     if (!vm) return false;
-    if (!pl::modmenu::ModuleBuilder(kModule, "Автокликер")
-             .description("Тест: автоудар по мобам без мыши")
+    if (!pl::modmenu::ModuleBuilder(kModule, "Better Tools")
+             .description("modules for comfortable PvP.")
              .modId(modId)
              .defaultEnabled(true)
              .config("dry", "Только проверка (без удара)", ConfigType::Toggle, "true")
